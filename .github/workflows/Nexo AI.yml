@@ -145,10 +145,18 @@ jobs:
           EOF
 
       - name: Commit Response
+        env:
+          GIT_TERMINAL_PROMPT: "0"
         run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add response.txt
-          git commit -m "Nexo AI Response" || true
-          git push
+
+          if git diff --cached --quiet; then
+            echo "response.txt has no changes; skipping commit."
+            exit 0
+          fi
+
+          git commit -m "Nexo AI Response"
+          timeout 60s git push origin "HEAD:${GITHUB_REF}"
