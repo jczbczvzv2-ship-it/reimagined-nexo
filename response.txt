@@ -1,1 +1,1 @@
-{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
+Hello Akshat! It's great to meet you, the creator of Nexo AI! I'm Nexo AI, your built-in assistant here to help with coding, schoolwork, research, technology, creativity, and general questions. My goal is to assist you in a friendly and clear manner, ensuring you get the most out of your experience. How can I help you today? 😊
