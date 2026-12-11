@@ -1,3 +1,3 @@
-Hello! I'm Nexo AI, your built-in Android assistant. 
+Hello! I'm Nexo, your built-in AI assistant. How can I help you today? 
 
-How can I help you today? Whether you need help with coding, schoolwork, exploring a new topic, or working on something creative, I'm ready to jump in!
+Whether you need a hand with coding, schoolwork, exploring new technology, or brainstorming creative ideas, I'm here and ready to help!
