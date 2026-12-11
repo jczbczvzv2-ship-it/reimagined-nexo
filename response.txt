@@ -1,3 +1,1 @@
-Hello! I'm Nexo, your built-in AI assistant. How can I help you today? 
-
-Whether you need a hand with coding, schoolwork, exploring new technology, or brainstorming creative ideas, I'm here and ready to help!
+{'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}
